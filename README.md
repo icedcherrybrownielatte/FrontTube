@@ -22,8 +22,8 @@ An unofficial YouTube player for the **jailbroken Apple TV 3**, in the style of 
 
 ## Install
 
-You need an Apple TV 3 on Apple TV software 7.x with a jailbreak that includes MobileSubstrate.  
-[This jailbreak is recommended if you have the AppleTV3,2 ]([docs/ASSETS.md](https://github.com/regulad/Blackb0x--))
+You need an Apple TV 3 on Apple TV software 7.9 with a jailbreak that includes MobileSubstrate.  
+[This jailbreak is recommended if you have the AppleTV3,2](https://github.com/regulad/Blackb0x--).  
 You need a Pwndfu setup for the AppleTV3,1. There is currently no way around this.
 
 **From nitoTV or apt:** add the repo `http://cydia.aestvus.xyz/`, then install **FrontTube**. Over SSH, as root:
@@ -101,3 +101,6 @@ Running your own repo with updates: [docs/PUBLISHING.md](docs/PUBLISHING.md).
 FrontTube is under the [GPL-3.0](LICENSE).
 
 **Not made by, affiliated with or endorsed by Google or YouTube.** YouTube is a trademark of Google LLC. FrontTube contains none of its artwork. Using it may be against YouTube's terms of service.
+
+> [!NOTE]
+> **LLM notice:** most of the code and documentation in this project was written by an LLM, directed by the maintainer. It has been extensively tested on real Apple TVs and will continue to be tested, but expect mistakes. Please report anything that breaks.
