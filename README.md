@@ -2,14 +2,13 @@
 
 <h1 align="center">FrontTube</h1>
 
-An unofficial YouTube player for the **jailbroken Apple TV 3**, in the style of YouTube's 2018 TV app. Native, up to 1080p, and it needs nothing but the jailbreak.
+An unofficial YouTube player for the **jailbroken Apple TV 3**, in the style of YouTube's 2018 TV app. Native, up to 1080p.
 
 | | |
 |---|---|
 | ![Search](docs/screenshots/search.png) | ![Results](docs/screenshots/results.png) |
 | ![Player](docs/screenshots/player.png) | ![Up next](docs/screenshots/up-next.png) |
 
-*Thumbnails and videos in the screenshots belong to their creators.*
 
 ## Features
 
@@ -23,9 +22,11 @@ An unofficial YouTube player for the **jailbroken Apple TV 3**, in the style of 
 
 ## Install
 
-You need an Apple TV 3 on Apple TV software 7.x with a jailbreak that includes MobileSubstrate.
+You need an Apple TV 3 on Apple TV software 7.x with a jailbreak that includes MobileSubstrate.  
+[This jailbreak is recommended if you have the AppleTV3,2 ]([docs/ASSETS.md](https://github.com/regulad/Blackb0x--))
+You need a Pwndfu setup for the AppleTV3,1. There is currently no way around this.
 
-**From Cydia or apt:** add the repo `http://cydia.aestvus.xyz/`, then install **FrontTube**. Over SSH, as root:
+**From nitoTV or apt:** add the repo `http://cydia.aestvus.xyz/`, then install **FrontTube**. Over SSH, as root:
 
 ```sh
 echo "deb http://cydia.aestvus.xyz/ ./" > /etc/apt/sources.list.d/fronttube.list
@@ -33,7 +34,7 @@ apt-get update
 apt-get install atv-fronttube
 ```
 
-Use `http://`, not `https://`: the Apple TV's old software cannot open modern secure addresses in Cydia.
+Use `http://`, not `https://`
 
 **By hand:** download the `.deb` from the [releases page](../../releases), copy it to the Apple TV and run:
 
@@ -49,10 +50,10 @@ The first start after installing can take about a minute: the Apple TV is busy a
 
 | Apple TV | Model | Software | Network | |
 |---|---|---|---|---|
-| Apple TV 3 (2013) | A1469, AppleTV3,2 | 7.9 (iOS 8.4.4) | | Works. The one it was developed on |
-| Apple TV 3 (2012) | A1427, AppleTV3,1 | 7.9 (iOS 8.4.4) | Wi-Fi | Works. Installing, home, search, playback up to 1080p, settings, log export |
+| Apple TV 3 (2013) | A1469, AppleTV3,2 | 7.9 (iOS 8.4.4) | Wi-Fi and Ethernet| Works. |
+| Apple TV 3 (2012) | A1427, AppleTV3,1 | 7.9 (iOS 8.4.4) | Wi-Fi | Works. |
 
-Also checked on the A1427 at every picture size its settings offer, from 1080p down to 640 x 480. Other 7.x versions should work but have not been tried. The Apple TV 2 and the Apple TV HD / 4K are not supported.
+There are no plans to support other tvOS 8.x (Apple TV Software 7.x) versions, or the Apple TV 2G.
 
 ## Remote
 
@@ -60,15 +61,15 @@ Also checked on the A1427 at every picture size its settings offer, from 1080p d
 |---|---|
 | Menu | Back; opens the side menu, and in the side menu closes the app |
 | Up, then Left / Right | Seek while watching |
-| Down | Suggestions while watching |
+| Down | Suggestions while on the player |
 | Play/Pause | Play or pause |
 
 ## Known limits
 
-- Live streams, captions, likes and subscribing are not supported yet.
-- Videos made for kids stop after about a minute: YouTube cuts them off.
+- Live streams, captions, likes and subscribing are not supported yet. They currently exist for looks only.
+- Videos with the "made for kids" tag stop after about a minute: YouTube blocks the requests.
 - YouTube changes often. If videos stop playing, look for an update.
-- On a slow or uneven connection the picture can drop to a low quality, or pause, before it recovers.
+
 
 ## Reporting a problem
 
