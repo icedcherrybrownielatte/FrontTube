@@ -1,0 +1,16 @@
+#!/bin/sh
+# FRONTTUBE_HELPER is set when the update helper runs dpkg: the helper must not be unloaded under itself, and the home
+# screen is not restarted (someone may be watching). ATV_NO_RESTART: no home screen restart either.
+[ "$1" = configure ] || exit 0
+D=/var/mobile/Library/FrontTube
+mkdir -p $D/update
+chown mobile:mobile $D $D/update
+sh /Applications/FrontTube.app/apply-art.sh
+su mobile -c uicache >/dev/null 2>&1 || uicache >/dev/null 2>&1
+J=/Library/LaunchDaemons/com.atv.fronttube.update.plist
+if [ -z "$FRONTTUBE_HELPER" ]; then
+  launchctl unload $J >/dev/null 2>&1
+  launchctl load $J >/dev/null 2>&1
+  [ -n "$ATV_NO_RESTART" ] || killall AppleTV >/dev/null 2>&1
+fi
+exit 0

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FRApplianceIdentifier</key>
+	<string>com.atv.frontrow.appliance.fronttube</string>
+	<key>FRApplianceLocalizableNameKey</key>
+	<string>FrontTube</string>
+	<key>FRPrimaryAppliance</key>
+	<true/>
+	<key>FRPrincipalClass</key>
+	<string>COMPUTERSAppliance</string>
+	<key>FRAppliancePreferedOrderValue</key>
+	<string>8</string>
+	<key>FRRemoteAppliance</key>
+	<true/>
+	<key>FRApplianceCategoryDescriptors</key>
+	<array/>
+	<key>FRHideIfNoCategories</key>
+	<false/>
+	<key>FRLocalizableStringsFileName</key>
+	<string>ComputersLocalizable</string>
+</dict>
+</plist>

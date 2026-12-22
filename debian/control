@@ -1,0 +1,12 @@
+Package: atv-fronttube
+Name: FrontTube
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: mobilesubstrate
+Maintainer: melisa <337398795+icedcherrybrownielatte@users.noreply.github.com>
+Description: Unofficial YouTube player for the Apple TV 3
+ A native app in the style of YouTube's 2018 TV app, with its own tile on the home screen. Needs only the jailbreak.
+ Not made by, affiliated with or endorsed by Google or YouTube.
+ Updates itself when its repo offers a newer signed version (Settings, Automatic updates).

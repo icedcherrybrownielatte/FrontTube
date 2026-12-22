@@ -1,0 +1,12 @@
+#!/bin/sh
+# What dpkg did not install itself: the icon and tile apply-art.sh copied, logs, and on purge the user's data.
+case "$1" in remove|purge)
+  killall FrontTube >/dev/null 2>&1
+  rm -rf /Applications/FrontTube.app /var/root/Library/FrontTubeUpdate /var/mobile/Library/FrontTube/update
+  rm -f /Applications/AppleTV.app/NewUI/com_atv_frontrow_appliance_fronttube@720.png /Applications/AppleTV.app/NewUI/com_atv_frontrow_appliance_fronttube@1080.png
+  rm -f /var/log/fronttube-update.log
+  [ "$1" = purge ] && rm -rf /var/mobile/Library/FrontTube /var/mobile/Library/Preferences/com.atv.fronttube.plist /var/mobile/Library/Caches/com.atv.fronttube
+  su mobile -c uicache >/dev/null 2>&1 || uicache >/dev/null 2>&1
+  [ -n "$ATV_NO_RESTART" ] || killall AppleTV >/dev/null 2>&1 ;;
+esac
+exit 0
