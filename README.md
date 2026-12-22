@@ -6,7 +6,7 @@ An unofficial YouTube player for the **jailbroken Apple TV 3**, in the style of 
 
 | | |
 |---|---|
-| ![Search](docs/screenshots/search.png) | ![Results](docs/screenshots/results.png) |
+| ![Home](docs/screenshots/home.png) | ![Search](docs/screenshots/search.png) |
 | ![Player](docs/screenshots/player.png) | ![Up next](docs/screenshots/up-next.png) |
 
 
